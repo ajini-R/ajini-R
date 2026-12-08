@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70"><defs><linearGradient id="ag" x1="0" x2="1"><stop offset="0" stop-color="#A855F7"/><stop offset=".5" stop-color="#EC4899"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="fadeLine" x1="0" x2="1"><stop offset="0" stop-color="#EC4899"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 2.4s ease-out infinite}
+@keyframes pl{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(2.4)}}
+.grow{transform-box:fill-box;transform-origin:left;animation:gr 1.4s .2s cubic-bezier(.2,.7,.2,1) both}@keyframes gr{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:sp 6s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}</style>
+<g class="spin"><path d="M14 22 L17 31 L26 34 L17 37 L14 46 L11 37 L2 34 L11 31 Z" fill="url(#ag)"/></g>
+<text class="up" x="38" y="44" font-size="27" font-weight="800" fill="#fff" letter-spacing="-.3">Tech Stack</text>
+<rect class="grow" x="38" y="58" width="1162" height="1.5" fill="url(#fadeLine)" opacity=".7"/></svg>

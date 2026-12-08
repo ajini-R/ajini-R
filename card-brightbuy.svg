@@ -1,9 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="260" viewBox="0 0 580 260">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".18"/><stop offset=".55" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
-<linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient></defs><style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif}</style>
-<rect x=".5" y=".5" width="579" height="259" rx="20" fill="#0E0E1A" stroke="#24243A"/><rect x=".5" y=".5" width="579" height="259" rx="20" fill="url(#g)"/>
-<rect x="80" y="0" width="420" height="2" fill="url(#top)"/>
-<rect x="32" y="30" width="46" height="46" rx="14" fill="#A855F7" fill-opacity=".15" stroke="#A855F7" stroke-opacity=".5"/>
-<text x="55" y="60" font-size="20" font-weight="800" fill="#A855F7" text-anchor="middle">B</text>
-<text x="94" y="61" font-size="24" font-weight="700" fill="#fff">BrightBuy</text>
-<text x="548" y="59" font-size="14" font-weight="600" fill="#A855F7" text-anchor="end">View code  →</text><text x="32" y="120" font-size="15.5" fill="#A8AEBB">Retail inventory &amp; online order management system with</text><text x="32" y="144" font-size="15.5" fill="#A8AEBB">atomic, deadlock-free ordering using MySQL stored</text><text x="32" y="168" font-size="15.5" fill="#A8AEBB">procedures, plus management reports.</text><rect x="32" y="200" width="60" height="28" rx="14" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".4"/><text x="62" y="218.5" font-size="13" fill="#A855F7" text-anchor="middle">React</text><rect x="100.4" y="200" width="75" height="28" rx="14" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".4"/><text x="138" y="218.5" font-size="13" fill="#A855F7" text-anchor="middle">Express</text><rect x="183.36" y="200" width="60" height="28" rx="14" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".4"/><text x="214" y="218.5" font-size="13" fill="#A855F7" text-anchor="middle">MySQL</text><rect x="251.76000000000002" y="200" width="104" height="28" rx="14" fill="#A855F7" fill-opacity=".12" stroke="#A855F7" stroke-opacity=".4"/><text x="304" y="218.5" font-size="13" fill="#A855F7" text-anchor="middle">Azure CI/CD</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="264" viewBox="0 0 590 264"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A855F7" stop-opacity=".2"/><stop offset=".55" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0"/><stop offset=".5" stop-color="#A855F7"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+<clipPath id="cl"><rect x="1" y="1" width="588" height="262" rx="22"/></clipPath>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pl 2.4s ease-out infinite}
+@keyframes pl{0%{opacity:.6;transform:scale(1)}100%{opacity:0;transform:scale(2.4)}}.beam{animation:bm 4s ease-in-out infinite}@keyframes bm{0%{transform:translateX(-260px)}100%{transform:translateX(600px)}}
+.arr{animation:ar 1.6s ease-in-out infinite}@keyframes ar{50%{transform:translateX(4px)}}
+.halo{animation:hl 3s ease-in-out infinite}@keyframes hl{50%{opacity:.9}}</style>
+<g class="up" style="animation-delay:0s">
+<rect x="1" y="1" width="588" height="262" rx="22" fill="#0E0E1A" stroke="#24243A" stroke-width="1.5"/>
+<rect x="1" y="1" width="588" height="262" rx="22" fill="url(#g)"/>
+<g clip-path="url(#cl)"><rect class="beam" x="0" y="0" width="240" height="2.5" fill="url(#beam)"/></g>
+<rect class="halo" x="30" y="28" width="50" height="50" rx="15" fill="#A855F7" opacity=".35" filter="url(#gl)"/>
+<rect x="30" y="28" width="50" height="50" rx="15" fill="#151526" stroke="#A855F7" stroke-opacity=".7" stroke-width="1.5"/>
+<text x="55" y="60" font-size="21" font-weight="800" fill="#A855F7" text-anchor="middle">B</text>
+<text x="96" y="62" font-size="25" font-weight="800" fill="#fff">BrightBuy</text>
+<g class="arr"><text x="556" y="60" font-size="14" font-weight="700" fill="#A855F7" text-anchor="end">View code  →</text></g>
+<text x="34" y="124" font-size="15.5" fill="#B4BAC6">Retail inventory &amp; online order management system with</text><text x="34" y="149" font-size="15.5" fill="#B4BAC6">atomic, deadlock-free ordering using MySQL stored</text><text x="34" y="174" font-size="15.5" fill="#B4BAC6">procedures, plus management reports.</text></g><g class="pop" style="animation-delay:0.50s"><rect x="34" y="206" width="62" height="28" rx="14" fill="#A855F7" fill-opacity=".13" stroke="#A855F7" stroke-opacity=".45"/><text x="65" y="224.5" font-size="13" fill="#A855F7" text-anchor="middle">React</text></g><g class="pop" style="animation-delay:0.60s"><rect x="104.4" y="206" width="77" height="28" rx="14" fill="#A855F7" fill-opacity=".13" stroke="#A855F7" stroke-opacity=".45"/><text x="143" y="224.5" font-size="13" fill="#A855F7" text-anchor="middle">Express</text></g><g class="pop" style="animation-delay:0.70s"><rect x="189.36" y="206" width="62" height="28" rx="14" fill="#A855F7" fill-opacity=".13" stroke="#A855F7" stroke-opacity=".45"/><text x="221" y="224.5" font-size="13" fill="#A855F7" text-anchor="middle">MySQL</text></g><g class="pop" style="animation-delay:0.80s"><rect x="259.76" y="206" width="106" height="28" rx="14" fill="#A855F7" fill-opacity=".13" stroke="#A855F7" stroke-opacity=".45"/><text x="313" y="224.5" font-size="13" fill="#A855F7" text-anchor="middle">Azure CI/CD</text></g></svg>
