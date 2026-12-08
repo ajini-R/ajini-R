@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+<defs><linearGradient id="ag" x1="0" x2="1"><stop offset="0" stop-color="#A855F7"/><stop offset=".5" stop-color="#EC4899"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="tg" x1="0" x2="1" gradientUnits="userSpaceOnUse" x1_="0"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".35" stop-color="#EC4899"/><stop offset=".7" stop-color="#F59E0B"/><stop offset="1" stop-color="#C4B5FD"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-300 0;300 0;-300 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-width=".6"/></pattern>
+<radialGradient id="fade" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="m"><rect width="1200" height="350" fill="url(#fade)"/></mask>
+<clipPath id="clip"><rect width="1200" height="350" rx="24"/></clipPath>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif}
+.o1{animation:a 12s ease-in-out infinite}.o2{animation:b2 14s ease-in-out infinite}.o3{animation:a 16s ease-in-out infinite reverse}.o4{animation:b2 18s ease-in-out infinite reverse}
+@keyframes a{50%{transform:translate(60px,30px)}}@keyframes b2{50%{transform:translate(-60px,-25px)}}
+.f1{animation:fi 1s ease-out both}.f2{animation:fi 1s .25s ease-out both}.f3{animation:fi 1s .5s ease-out both}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}</style></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="350" fill="#07070F"/>
+<g filter="url(#b)" opacity=".5">
+<circle class="o1" cx="250" cy="60" r="170" fill="#A855F7"/><circle class="o2" cx="950" cy="70" r="160" fill="#EC4899"/>
+<circle class="o3" cx="700" cy="360" r="150" fill="#F59E0B" opacity=".7"/><circle class="o4" cx="120" cy="360" r="130" fill="#22D3EE" opacity=".6"/></g>
+<rect width="1200" height="350" fill="url(#grid)" opacity=".06" mask="url(#m)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="349" rx="24" fill="none" stroke="#2A2A44"/>
+<g class="f1"><rect x="455" y="92" width="290" height="44" rx="22" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".35"/>
+<text x="600" y="121" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">✦  HELLO, I'M  ✦</text></g>
+<g class="f2"><text x="600" y="222" font-size="80" font-weight="800" fill="url(#tg)" text-anchor="middle" letter-spacing="-1.5">Ajini Rasadhika</text></g>
+<g class="f3"><text x="600" y="278" font-size="21" fill="#D1D5DB" text-anchor="middle">Computer Science &amp; Engineering Undergraduate  ·  University of Moratuwa</text></g>
+</svg>
