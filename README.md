@@ -2,8 +2,8 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/ajini-rasadhika-772625322/"><img src="./btn-linkedin.svg?v=6" height="46" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:ajj2k20pk@gmail.com"><img src="./btn-email.svg?v=6" height="46" alt="Email me"/></a></p>
 
-<img src="./title-about.svg?v=6" width="100%" alt="About Me"/>
-<img src="./about.svg?v=6" width="100%" alt="I'm a Computer Science and Engineering undergraduate at the University of Moratuwa, Sri Lanka, and a full stack developer. I'm passionate about AI, machine learning and cloud fundamentals."/>
+<img src="./title-about.svg?v=8" width="100%" alt="About Me"/>
+<img src="./about.svg?v=8" width="100%" alt="I'm a Computer Science and Engineering undergraduate at the University of Moratuwa, Sri Lanka, and a full stack developer. I'm passionate about AI, machine learning and cloud fundamentals."/>
 
 <img src="./title-stack.svg?v=6" width="100%" alt="Tech Stack"/>
 <img src="./stack.svg?v=6" width="100%" alt="Python, Java, JavaScript, TypeScript, C, C++, React, HTML5, CSS3, Node.js, Express, MySQL, PostgreSQL, MongoDB, Pandas, NumPy, VHDL, Git, GitHub, VS Code"/>
